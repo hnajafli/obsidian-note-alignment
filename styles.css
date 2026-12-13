@@ -1,0 +1,22 @@
+/* Apply only inside Markdown notes managed by this plugin. */
+.note-alignment-view[data-note-alignment="left"] { --note-alignment-value: left; }
+.note-alignment-view[data-note-alignment="center"] { --note-alignment-value: center; }
+.note-alignment-view[data-note-alignment="right"] { --note-alignment-value: right; }
+.note-alignment-view[data-note-alignment="justify"] { --note-alignment-value: justify; }
+
+/* Reading view and rendered prose widgets in Live Preview. */
+.note-alignment-view[data-note-alignment]
+  :is(.markdown-preview-view, .markdown-rendered)
+  :is(p, h1, h2, h3, h4, h5, h6, li, dt, dd):not(:is(pre, table, .metadata-container, .internal-embed, .callout-title) *) {
+  text-align: var(--note-alignment-value) !important;
+}
+
+/* CodeMirror 6: Live Preview and Source mode. Preserve structural text. */
+.note-alignment-view[data-note-alignment]
+  .markdown-source-view.mod-cm6 .cm-content .cm-line:not(.HyperMD-codeblock, .HyperMD-table-row, .HyperMD-frontmatter):not(:has(.cm-embed-block, .cm-table-widget)):not(.internal-embed *) {
+  text-align: var(--note-alignment-value) !important;
+}
+
+.note-alignment-view[data-note-alignment] .inline-title:not(.internal-embed *, .markdown-embed *) {
+  text-align: var(--note-alignment-value) !important;
+}

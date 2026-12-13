@@ -1,0 +1,14 @@
+{
+  "name": "obsidian-note-alignment",
+  "version": "1.3.3",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "test": "node --test tests/alignment.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

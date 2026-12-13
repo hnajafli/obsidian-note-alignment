@@ -1,0 +1,10 @@
+{
+  "id": "note-alignment",
+  "name": "Note Alignment",
+  "version": "1.3.3",
+  "minAppVersion": "1.5.0",
+  "description": "Set text alignment and page width for individual notes or an entire vault.",
+  "author": "Huseyn K. Najafli",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/hnajafli"
+}
